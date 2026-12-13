@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+  <title id="title">Programming language decision workflow</title>
+  <desc id="desc">Illustrative workflow from task input through constraints, evidence, scoring, and output</desc>
+  <rect width="960" height="240" fill="#ffffff"/>
+  <g fill="#eef3fb" stroke="#2d4f7c" stroke-width="3">
+    <rect x="30" y="70" width="150" height="100" rx="12"/>
+    <rect x="220" y="70" width="150" height="100" rx="12"/>
+    <rect x="410" y="70" width="150" height="100" rx="12"/>
+    <rect x="600" y="70" width="150" height="100" rx="12"/>
+    <rect x="790" y="70" width="150" height="100" rx="12"/>
+  </g>
+  <g fill="#17233c" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">
+    <text x="105" y="112">Task</text><text x="105" y="138">and fast path</text>
+    <text x="295" y="112">Hard</text><text x="295" y="138">constraints</text>
+    <text x="485" y="112">Repository</text><text x="485" y="138">evidence</text>
+    <text x="675" y="112">Weighted</text><text x="675" y="138">scoring</text>
+    <text x="865" y="112">Language</text><text x="865" y="138">record</text>
+  </g>
+  <g stroke="#45b7a2" stroke-width="7" stroke-linecap="round">
+    <path d="M180 120h40"/>
+    <path d="M370 120h40"/>
+    <path d="M560 120h40"/>
+    <path d="M750 120h40"/>
+  </g>
+</svg>
